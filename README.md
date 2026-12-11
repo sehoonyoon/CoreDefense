@@ -64,6 +64,8 @@ CoreDefense.sln
 
 ## 3. 실행 순서
 
+> **먼저 zip 을 "압축 풀기" 한 뒤 풀린 폴더에서 실행해 주세요.** zip 안에서 바로 열면 "파일을 찾을 수 없음" 오류가 납니다.
+>
 > **Windows 에서 빠르게** — DB 3개를 켜고 `sql/schema.sql` 을 실행한 뒤
 > `1_server.bat` (서버) → `2_clients.bat` (클라이언트 2개, 1280x720 창 두 개) → 필요하면 `3_bots.bat` (봇 팀원 2명)
 > 클라이언트는 `Build/Windows/CoreDefense.exe` 입니다. Unity 없이 바로 실행됩니다.
