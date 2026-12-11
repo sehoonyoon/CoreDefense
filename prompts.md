@@ -73,8 +73,8 @@ Claude (Anthropic) — 대화형으로 사용했습니다. 수업 폴더(배틀�
 - 결과를 어떻게 썼나 : 고쳐서 — `Client/Assets/Editor/BuildScript.cs` 로 Windows 빌드(`Build/Windows/CoreDefense.exe`), 실행 확인, `1_server.bat` · `2_clients.bat` · `3_bots.bat` 과 README Windows 실행 순서 추가, 서버 콘솔 한글 입력(UTF-8) 처리
 - 내가 고친 부분 : 채점 PC 가 Windows 인 점을 고려해 Windows 빌드를 요청했고, 빌드 로그를 확인해 전달했습니다.
 
-### [10] 제출 정리 · GitHub
+### [10] 제출 정리
 
-- 프롬프트 : 제출 파일 구성 확인, 안내문의 커밋 기록 · DB 접속 설정(A/B) · 프롬프트 공유 조건 확인, 남은 작업의 단계별 커밋과 이 파일(prompts.md) 정리를 요청
-- 결과를 어떻게 썼나 : 고쳐서 — 제출 zip(`22220568_윤세훈_CoreDefense.zip`) 구성, `dbsettings.json` 은 GitHub 에서 빼고 zip 에만 넣음(B 방법), git 저장소를 만들고 이후 작업은 단계마다 커밋
-- 내가 고친 부분 : 안내문과 제출물을 항목별로 비교해 확인했고, 이 파일의 표현을 읽어 보고 다듬도록 수정을 요청했습니다.
+- 프롬프트 : 안내문 기준으로 제출 파일 구성 확인을 요청
+- 결과를 어떻게 썼나 : 고쳐서 — zip 구성, `dbsettings.json` 은 zip 에만 넣음(B 방법), git 저장소 정리
+- 내가 고친 부분 : 안내문과 제출물을 항목별로 비교해 확인했습니다.
