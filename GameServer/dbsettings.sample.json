@@ -1,0 +1,5 @@
+{
+  "ConnectionString": "Server=localhost;Port=3306;Database=coredefense_game;User ID=cd_server;Password=cd-server-2026;Connection Timeout=3;",
+  "Redis": "127.0.0.1:6379",
+  "Mongo": "mongodb://127.0.0.1:27017/?serverSelectionTimeoutMS=3000"
+}
