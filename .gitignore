@@ -1,0 +1,27 @@
+# 빌드 결과
+bin/
+obj/
+.vs/
+*.user
+.DS_Store
+
+# Unity
+Client/Library/
+Client/Temp/
+Client/Logs/
+Client/UserSettings/
+Client/Build/
+Client/Builds/
+Client/*.csproj
+Client/*.sln
+Client/*.slnx
+
+# ★ DB 접속 정보 — GitHub 에 올리지 않습니다 (압축 파일에만 넣음)
+dbsettings.json
+
+# 실행 파일 (압축 파일에만 넣음 — GitHub 에는 소스만)
+Build/
+
+# 맥 테스트용 스크립트·로그 (제출물 아님)
+tools/
+_logs/
