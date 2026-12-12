@@ -1,9 +1,10 @@
 @echo off
-chcp 65001 > nul
 title CoreDefense Server
 cd /d "%~dp0"
-echo "%~dp0" | find /i "\Temp1_" > nul && (
-  echo [!] You are running this inside the zip. Right-click the zip, "Extract All", then run it from the extracted folder.
+set "HERE=%~dp0"
+if not "%HERE:\Temp1_=%"=="%HERE%" (
+  echo [!] You are running this inside the zip.
+  echo     Right-click the zip, choose "Extract All", then run it from the extracted folder.
   pause
   exit /b 1
 )
